@@ -9,6 +9,15 @@
   <img src="https://komarev.com/ghpvc/?username=Amandi1221&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/Amandi1221">
+    <img src="https://img.shields.io/badge/GitHub-Amandi1221-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/s-k-amandi-chamathsara-90490b331">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+</p>
+
 ---
 
 ## 👩‍💻 About Me
@@ -19,11 +28,11 @@ I enjoy developing practical software applications, exploring new technologies, 
 
 I'm also interested in **Computer Networking, IT Infrastructure, and Cloud Computing**, and continuously working to expand my technical knowledge.
 
-- 💼 Currently working as a Software Engineer Intern at Source Code Limited.
-- 🎓 Higher National Diploma in Information Technology (HNDIT) – SLIATE.
-- 💻 Interested in Software Engineering and Web Development.
-- 🌐 Exploring Computer Networking and IT Infrastructure.
-- 🚀 Passionate about continuous learning and building practical projects.
+- 💼 **Current Role:** Software Engineer Intern at Source Code Limited
+- 🎓 **Education:** Higher National Diploma in Information Technology – SLIATE
+- 💻 **Interests:** Software Engineering and Web Development
+- 🌐 **Exploring:** Computer Networking and IT Infrastructure
+- 🚀 **Goal:** Continuously improving my technical and professional skills
 
 ---
 
@@ -32,30 +41,42 @@ I'm also interested in **Computer Networking, IT Infrastructure, and Cloud Compu
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,php,js,cs,python" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=java,php,js,cs,python" alt="Programming Languages"/>
 </p>
 
-### Web Development
+### Web Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap" alt="Web Development" />
+  <img src="https://skillicons.dev/icons?i=html,css" alt="Web Technologies"/>
+</p>
+
+### Frameworks & Libraries
+
+<p>
+  <img src="https://skillicons.dev/icons?i=bootstrap" alt="Bootstrap"/>
+</p>
+
+### Project Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express" alt="Project Technologies"/>
 </p>
 
 ### Database
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql" alt="Database" />
+  <img src="https://skillicons.dev/icons?i=mysql" alt="Database"/>
 </p>
 
 ### Tools & Development Environments
 
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github,figma" alt="Development Tools" />
+  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github,figma" alt="Development Tools"/>
 </p>
 
-**Other Tools:** Apache NetBeans, WAMP, XAMPP
+**Additional Tools:** Apache NetBeans, WAMP, XAMPP
 
-### Additional Interests
+### Other Technical Interests
 
 - Computer Networking
 - Network Fundamentals
@@ -67,73 +88,45 @@ I'm also interested in **Computer Networking, IT Infrastructure, and Cloud Compu
 
 ## 🚀 Featured Projects
 
-### 1. Employee Management System
+### 01. Employee Management System
 
 A full-stack web application developed to manage employee records with Create, Read, Update, and Delete (CRUD) functionality.
 
-**Technologies Used:**
-- React.js
-- Node.js
-- Express.js
-- MySQL
+**Technologies:** React.js, Node.js, Express.js, MySQL
 
-🔗 [View Project on GitHub](https://github.com/Amandi1221/Employee-Management-System)
+[View Project →](https://github.com/Amandi1221/Employee-Management-System)
 
----
-
-### 2. Online Food Ordering & Restaurant Management System
+### 02. Online Food Ordering & Restaurant Management System
 
 A web-based application developed to manage online food ordering and restaurant operations.
 
-**Technologies Used:**
-- HTML5
-- CSS3
-- JavaScript
-- PHP
-- MySQL
-- WAMP
+**Technologies:** HTML5, CSS3, JavaScript, PHP, MySQL, WAMP
 
-🔗 [View Project on GitHub](https://github.com/Amandi1221/Online-Food-Ordering-Restaurant-Management-System)
+[View Project →](https://github.com/Amandi1221/Online-Food-Ordering-Restaurant-Management-System)
 
----
-
-### 3. Airline Management System
+### 03. Airline Management System
 
 A Java-based desktop application designed to manage flight schedules, bookings, and passenger information.
 
-**Technologies Used:**
-- Java
-- MySQL
-- NetBeans
+**Technologies:** Java, MySQL, NetBeans
 
-🔗 [View Project on GitHub](https://github.com/Amandi1221/Airline-Management-System)
+[View Project →](https://github.com/Amandi1221/Airline-Management-System)
 
----
-
-### 4. Cafe Management System
+### 04. Cafe Management System
 
 A desktop application developed to manage cafe orders, items, and billing operations.
 
-**Technologies Used:**
-- Java
-- MySQL
-- Java Swing
-- NetBeans
+**Technologies:** Java, MySQL, Java Swing, NetBeans
 
-🔗 [View Project on GitHub](https://github.com/Amandi1221/Cafe-Management-System)
+[View Project →](https://github.com/Amandi1221/Cafe-Management-System)
 
----
-
-### 5. Ice Cream Shop Management System
+### 05. Ice Cream Shop Management System
 
 A Windows Forms application developed to manage ice cream shop orders and calculate total prices.
 
-**Technologies Used:**
-- C#
-- Windows Forms
-- Visual Studio
+**Technologies:** C#, Windows Forms, Visual Studio
 
-🔗 [View Project on GitHub](https://github.com/Amandi1221/Ice-Cream-Shop)
+[View Project →](https://github.com/Amandi1221/Ice-Cream-Shop)
 
 ---
 
@@ -142,6 +135,8 @@ A Windows Forms application developed to manage ice cream shop orders and calcul
 **Higher National Diploma in Information Technology (HNDIT)**
 
 Sri Lanka Institute of Advanced Technological Education (SLIATE)
+
+*Currently completing industrial training.*
 
 ---
 
@@ -158,15 +153,14 @@ Sri Lanka Institute of Advanced Technological Education (SLIATE)
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Amandi1221&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amandi1221&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+  <img src="https://streak-stats.demolab.com?user=Amandi1221&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Amandi1221&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+  <i>Keep learning. Keep building. Keep improving.</i>
 </p>
 
 ---
@@ -175,23 +169,25 @@ Sri Lanka Institute of Advanced Technological Education (SLIATE)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/s-k-amandi-chamathsara-90490b331">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://amandi1221.github.io/Amandi1221/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="mailto:chamathsaraamandi2003@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://github.com/Amandi1221">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
 ---
 
 <p align="center">
-  <i>"Always learning, building, and exploring new technologies."</i>
+  <b>Thank you for visiting my GitHub profile!</b>
 </p>
 
-<h3 align="center">⭐ Thank You for Visiting My Profile! ⭐</h3>
+<p align="center">
+  ⭐ <i>Always learning, building, and exploring new technologies.</i> ⭐
+</p>
