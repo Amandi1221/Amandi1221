@@ -1,22 +1,29 @@
 
-<h1 align="center">Hi 👋, I'm Amandi Chamathsara</h1>
+<div align="center">
 
-<h3 align="center">
-  Software Engineer Intern | HNDIT Undergraduate | Networking Enthusiast
-</h3>
+# Hi 👋, I'm Amandi Chamathsara
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Amandi1221&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+### Software Engineer Intern | HNDIT Undergraduate | Networking Enthusiast
+
+<p>
+  <a href="https://github.com/Amandi1221">
+    <img src="https://komarev.com/ghpvc/?username=Amandi1221&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  </a>
 </p>
 
-<p align="center">
+<p>
   <a href="https://github.com/Amandi1221">
     <img src="https://img.shields.io/badge/GitHub-Amandi1221-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
   <a href="https://www.linkedin.com/in/s-k-amandi-chamathsara-90490b331">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
   </a>
+  <a href="https://amandi1221.github.io/Amandi1221/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-2E8B57?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
 </p>
+
+</div>
 
 ---
 
@@ -26,13 +33,15 @@ I'm an Information Technology undergraduate at the **Sri Lanka Institute of Adva
 
 I enjoy developing practical software applications, exploring new technologies, and solving real-world problems through programming.
 
-I'm also interested in **Computer Networking, IT Infrastructure, and Cloud Computing**, and continuously working to expand my technical knowledge.
+I have experience working with programming languages, web technologies, databases, and application development. I have also developed full-stack applications using React.js, Node.js, and Express.js.
+
+In addition to software development, I'm interested in **Computer Networking, IT Infrastructure, and Cloud Computing**. I continuously work on improving my technical knowledge and professional skills.
 
 - 💼 **Current Role:** Software Engineer Intern at Source Code Limited
 - 🎓 **Education:** Higher National Diploma in Information Technology – SLIATE
 - 💻 **Interests:** Software Engineering and Web Development
-- 🌐 **Exploring:** Computer Networking and IT Infrastructure
-- 🚀 **Goal:** Continuously improving my technical and professional skills
+- 🌐 **Exploring:** Computer Networking, IT Infrastructure and Cloud Computing
+- 🚀 **Goal:** Continuous learning and professional growth
 
 ---
 
@@ -53,19 +62,19 @@ I'm also interested in **Computer Networking, IT Infrastructure, and Cloud Compu
 ### Frameworks & Libraries
 
 <p>
-  <img src="https://skillicons.dev/icons?i=bootstrap" alt="Bootstrap"/>
+  <img src="https://skillicons.dev/icons?i=bootstrap,react" alt="Frameworks and Libraries"/>
 </p>
 
-### Project Technologies
+### Backend Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express" alt="Project Technologies"/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend Technologies"/>
 </p>
 
-### Database
+### Database Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql" alt="Database"/>
+  <img src="https://skillicons.dev/icons?i=mysql" alt="Database Technologies"/>
 </p>
 
 ### Tools & Development Environments
@@ -83,6 +92,7 @@ I'm also interested in **Computer Networking, IT Infrastructure, and Cloud Compu
 - IT Infrastructure
 - Cloud Computing
 - Database Management
+- Object-Oriented Programming
 
 ---
 
@@ -94,7 +104,7 @@ A full-stack web application developed to manage employee records with Create, R
 
 **Technologies:** React.js, Node.js, Express.js, MySQL
 
-[View Project →](https://github.com/Amandi1221/Employee-Management-System)
+[View Project](https://github.com/Amandi1221/Employee-Management-System)
 
 ### 02. Online Food Ordering & Restaurant Management System
 
@@ -102,7 +112,7 @@ A web-based application developed to manage online food ordering and restaurant 
 
 **Technologies:** HTML5, CSS3, JavaScript, PHP, MySQL, WAMP
 
-[View Project →](https://github.com/Amandi1221/Online-Food-Ordering-Restaurant-Management-System)
+[View Project](https://github.com/Amandi1221/Online-Food-Ordering-Restaurant-Management-System)
 
 ### 03. Airline Management System
 
@@ -110,7 +120,7 @@ A Java-based desktop application designed to manage flight schedules, bookings, 
 
 **Technologies:** Java, MySQL, NetBeans
 
-[View Project →](https://github.com/Amandi1221/Airline-Management-System)
+[View Project](https://github.com/Amandi1221/Airline-Management-System)
 
 ### 04. Cafe Management System
 
@@ -118,7 +128,7 @@ A desktop application developed to manage cafe orders, items, and billing operat
 
 **Technologies:** Java, MySQL, Java Swing, NetBeans
 
-[View Project →](https://github.com/Amandi1221/Cafe-Management-System)
+[View Project](https://github.com/Amandi1221/Cafe-Management-System)
 
 ### 05. Ice Cream Shop Management System
 
@@ -126,14 +136,11 @@ A Windows Forms application developed to manage ice cream shop orders and calcul
 
 **Technologies:** C#, Windows Forms, Visual Studio
 
-[View Project →](https://github.com/Amandi1221/Ice-Cream-Shop)
-
 ---
 
 ## 🎓 Education
 
-**Higher National Diploma in Information Technology (HNDIT)**
-
+**Higher National Diploma in Information Technology (HNDIT)**  
 Sri Lanka Institute of Advanced Technological Education (SLIATE)
 
 *Currently completing industrial training.*
@@ -153,41 +160,52 @@ Sri Lanka Institute of Advanced Technological Education (SLIATE)
 
 ---
 
-## 📊 GitHub Activity
+## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Amandi1221&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <i>Keep learning. Keep building. Keep improving.</i>
-</p>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Amandi1221&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amandi1221&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+
+<br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=Amandi1221&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+</div>
 
 ---
 
 ## 🌐 Connect With Me
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/s-k-amandi-chamathsara-90490b331">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://amandi1221.github.io/Amandi1221/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="mailto:chamathsaraamandi2003@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://github.com/Amandi1221">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
+<div align="center">
+
+<a href="https://www.linkedin.com/in/s-k-amandi-chamathsara-90490b331">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+</a>
+
+<a href="https://github.com/Amandi1221">
+  <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
+</a>
+
+<a href="https://amandi1221.github.io/Amandi1221/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-green?style=for-the-badge&logo=googlechrome" alt="Portfolio"/>
+</a>
+
+<a href="mailto:chamathsaraamandi2003@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" alt="Email"/>
+</a>
+
+</div>
 
 ---
 
-<p align="center">
-  <b>Thank you for visiting my GitHub profile!</b>
-</p>
+<div align="center">
 
-<p align="center">
-  ⭐ <i>Always learning, building, and exploring new technologies.</i> ⭐
-</p>
+### 💡 Keep Learning. Keep Building. Keep Improving.
+
+**Thank you for visiting my GitHub profile!**
+
+⭐ Always learning, building, and exploring new technologies.
+
+</div>
