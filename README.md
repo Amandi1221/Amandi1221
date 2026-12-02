@@ -162,15 +162,29 @@ Sri Lanka Institute of Advanced Technological Education (SLIATE)
 
 ## 📊 GitHub Statistics
 
+<h2 align="center">📊 GitHub Statistics</h2>
+
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Amandi1221&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics"/>
+  <img 
+    src="https://github-readme-stats.vercel.app/api?username=Amandi1221&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+    alt="GitHub Statistics"
+    height="180"
+  />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amandi1221&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+  <img 
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amandi1221&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Most Used Languages"
+    height="180"
+  />
 
-<br/>
+  <br><br>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=Amandi1221&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img
+    src="https://streak-stats.demolab.com?user=Amandi1221&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak"
+    width="70%"
+  />
 
 </div>
 
