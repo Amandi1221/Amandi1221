@@ -162,8 +162,6 @@ Sri Lanka Institute of Advanced Technological Education (SLIATE)
 
 ## 📊 GitHub Statistics
 
-<h2 align="center">📊 GitHub Statistics</h2>
-
 <div align="center">
 
   <img
