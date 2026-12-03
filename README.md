@@ -136,6 +136,8 @@ A Windows Forms application developed to manage ice cream shop orders and calcul
 
 **Technologies:** C#, Windows Forms, Visual Studio
 
+[View Project](https://github.com/Amandi1221/Ice-Cream-Shop)
+
 ---
 
 ## 🎓 Education
