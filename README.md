@@ -1,47 +1,45 @@
-
-<div align="center">
+&#x20;\<div align="center">
 
 # Hi 👋, I'm Amandi Chamathsara
 
 ### Software Engineer Intern | HNDIT Undergraduate | Networking Enthusiast
 
-<p>
-  <a href="https://github.com/Amandi1221">
-    <img src="https://komarev.com/ghpvc/?username=Amandi1221&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-  </a>
-</p>
+\<p>
+&#x20; \<a href="[https://github.com/Amandi1221](https://github.com/Amandi1221)">
+&#x20;   \<img src="[https://komarev.com/ghpvc/?username=Amandi1221&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Amandi1221\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views"/>
+&#x20; \</a>
+\</p>
 
-<p>
-  <a href="https://github.com/Amandi1221">
-    <img src="https://img.shields.io/badge/GitHub-Amandi1221-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/s-k-amandi-chamathsara-90490b331">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="https://amandi1221.github.io/Amandi1221/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-2E8B57?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
-</p>
+\<p>
+&#x20; \<a href="[https://github.com/Amandi1221](https://github.com/Amandi1221)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/s-k-amandi-chamathsara-90490b331](https://www.linkedin.com/in/s-k-amandi-chamathsara-90490b331)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>
+&#x20; \</a>
+&#x20; \<a href="[https://amandi1221.github.io/Amandi1221/](https://amandi1221.github.io/Amandi1221/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit-2E8B57?style=for-the-badge&logo=google-chrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-2E8B57?style=for-the-badge\&logo=google-chrome\&logoColor=white)" alt="Portfolio"/>
+&#x20; \</a>
+\</p>
 
-</div>
+\</div>
 
 ---
 
 ## 👩‍💻 About Me
 
-I'm an Information Technology undergraduate at the **Sri Lanka Institute of Advanced Technological Education (SLIATE)**, currently completing my industrial training as a **Software Engineer Intern at Source Code Limited**.
+I am an enthusiastic IT undergraduate currently pursuing a Higher National Diploma in Information Technology (HNDIT) at the Sri Lanka Institute of Advanced Technological Education (SLIATE).
 
-I enjoy developing practical software applications, exploring new technologies, and solving real-world problems through programming.
+Currently, I am working as a **Software Engineer Intern at Source Code Limited**, where I am developing my technical knowledge and gaining practical industry experience.
 
-I have experience working with programming languages, web technologies, databases, and application development. I have also developed full-stack applications using React.js, Node.js, and Express.js.
+I am passionate about software development, full-stack development, and computer networking. I enjoy learning new technologies, solving problems, and building practical applications.
 
-In addition to software development, I'm interested in **Computer Networking, IT Infrastructure, and Cloud Computing**. I continuously work on improving my technical knowledge and professional skills.
-
-- 💼 **Current Role:** Software Engineer Intern at Source Code Limited
-- 🎓 **Education:** Higher National Diploma in Information Technology – SLIATE
-- 💻 **Interests:** Software Engineering and Web Development
-- 🌐 **Exploring:** Computer Networking, IT Infrastructure and Cloud Computing
-- 🚀 **Goal:** Continuous learning and professional growth
+- 💼 Currently working as a Software Engineer Intern at Source Code Limited.
+- 🎓 Pursuing HNDIT at SLIATE.
+- 💻 Interested in Software Engineering and Full Stack Development.
+- 🌐 Interested in Computer Networking and IT Infrastructure.
+- 🚀 Continuously learning and improving my technical skills.
+- 🎯 Aspiring to become a skilled Software Engineer.
 
 ---
 
@@ -49,113 +47,120 @@ In addition to software development, I'm interested in **Computer Networking, IT
 
 ### Programming Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,php,js,cs,python" alt="Programming Languages"/>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,php,js,cs,python](https://skillicons.dev/icons?i=java,php,js,cs,python)" alt="Programming Languages"/>
+\</p>
 
 ### Web Technologies
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css" alt="Web Technologies"/>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,bootstrap](https://skillicons.dev/icons?i=html,css,bootstrap)" alt="Web Technologies"/>
+\</p>
 
-### Frameworks & Libraries
+### Frameworks & Backend Technologies
 
-<p>
-  <img src="https://skillicons.dev/icons?i=bootstrap,react" alt="Frameworks and Libraries"/>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nodejs,express](https://skillicons.dev/icons?i=react,nodejs,express)" alt="Frameworks and Backend"/>
+\</p>
 
-### Backend Technologies
+### Database
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend Technologies"/>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" alt="Database"/>
+\</p>
 
-### Database Technologies
+### Development Tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql" alt="Database Technologies"/>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,visualstudio,netbeans,git,github,figma](https://skillicons.dev/icons?i=vscode,visualstudio,netbeans,git,github,figma)" alt="Development Tools"/>
+\</p>
 
-### Tools & Development Environments
+### Additional Knowledge
 
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github,figma" alt="Development Tools"/>
-</p>
-
-**Additional Tools:** Apache NetBeans, WAMP, XAMPP
-
-### Other Technical Interests
-
-- Computer Networking
-- Network Fundamentals
-- IT Infrastructure
-- Cloud Computing
+- Apache NetBeans
+- WAMP Server and XAMPP
+- Computer Networking Fundamentals
 - Database Management
-- Object-Oriented Programming
+- Responsive Web Development
 
 ---
 
 ## 🚀 Featured Projects
 
-### 01. Employee Management System
-
-A full-stack web application developed to manage employee records with Create, Read, Update, and Delete (CRUD) functionality.
+### 1. Employee Management System
 
 **Technologies:** React.js, Node.js, Express.js, MySQL
 
-[View Project](https://github.com/Amandi1221/Employee-Management-System)
+- Developed an employee management application with CRUD operations.
+- Implemented employee search, filtering, and sorting.
+- Designed a dashboard with employee statistics.
+- Added form validation and duplicate email prevention.
 
-### 02. Online Food Ordering & Restaurant Management System
+🔗 [View Project](https://github.com/Amandi1221/Employee-Management-System)
 
-A web-based application developed to manage online food ordering and restaurant operations.
+### 2. Sea Pearl Bistro – Online Food Ordering & Restaurant Management System
 
-**Technologies:** HTML5, CSS3, JavaScript, PHP, MySQL, WAMP
+**Technologies:** HTML, CSS, JavaScript, PHP, MySQL
 
-[View Project](https://github.com/Amandi1221/Online-Food-Ordering-Restaurant-Management-System)
+- Developed a restaurant-themed online food ordering application.
+- Implemented customer registration and login.
+- Created menu browsing, cart, and order placement functionality.
+- Designed an administrative dashboard.
 
-### 03. Airline Management System
+🔗 [View Project](https://github.com/Amandi1221/Online-Food-Ordering-Restaurant-Management-System)
 
-A Java-based desktop application designed to manage flight schedules, bookings, and passenger information.
+### 3. Airline Management System
 
-**Technologies:** Java, MySQL, NetBeans
+**Technologies:** Java, Java Swing, MySQL
 
-[View Project](https://github.com/Amandi1221/Airline-Management-System)
+- Developed an airline management application.
+- Implemented flight, employee, and passenger management.
+- Included ticket booking and cancellation functionality.
 
-### 04. Cafe Management System
+🔗 [View Project](https://github.com/Amandi1221/Airline-Management-System)
 
-A desktop application developed to manage cafe orders, items, and billing operations.
+### 4. Cafe Management System
 
-**Technologies:** Java, MySQL, Java Swing, NetBeans
+**Technologies:** Java, Java Swing, MySQL
 
-[View Project](https://github.com/Amandi1221/Cafe-Management-System)
+- Developed a desktop-based cafe management application.
+- Implemented order management and billing functionality.
+- Used MySQL for database management.
 
-### 05. Ice Cream Shop Management System
+🔗 [View Project](https://github.com/Amandi1221/Cafe-Management-System)
 
-A Windows Forms application developed to manage ice cream shop orders and calculate total prices.
+### 5. Ice Cream Shop Management System
 
-**Technologies:** C#, Windows Forms, Visual Studio
+**Technologies:** C#, Windows Forms, .NET
 
-[View Project](https://github.com/Amandi1221/Ice-Cream-Shop)
+- Developed a Windows Forms desktop application.
+- Included ice cream, cake, drink, and milkshake selections.
+- Implemented quantity selection and total price calculation.
+
+🔗 [View Project](https://github.com/Amandi1221/Ice-Cream-Shop)
 
 ---
 
 ## 🎓 Education
 
-**Higher National Diploma in Information Technology (HNDIT)**  
-Sri Lanka Institute of Advanced Technological Education (SLIATE)
+**Higher National Diploma in Information Technology (HNDIT)**
 
-*Currently completing industrial training.*
+Sri Lanka Institute of Advanced Technological Education (SLIATE), Dehiwala
+
+2024 – Present
+
+Currently undertaking industrial training as part of my professional development.
 
 ---
 
-## 📜 Certifications & Professional Learning
+## 📜 Certifications & Courses
 
 - Cisco Networking Academy – CCNP Enterprise: Core Networking
 - Cisco Networking Academy – IT Essentials
 - Cisco Networking Academy – Networking Basics
+- Cisco Networking Academy – Networking Essentials
 - Cisco Networking Academy – Industrial Networking Essentials
-- Cisco Networking Academy – Introduction to IoT & Digital Transformation
+- Cisco Networking Academy – Introduction to IoT and Digital Transformation
 - University of Moratuwa – Python for Beginners
 - University of Moratuwa – Web Design for Beginners
 - Alison – UI Design with Figma
@@ -164,62 +169,30 @@ Sri Lanka Institute of Advanced Technological Education (SLIATE)
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Amandi1221&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Amandi1221\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats"/>
+\</p>
 
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=Amandi1221&show_icons=true&theme=tokyonight&hide_border=true"
-    alt="GitHub Statistics"
-    height="180"
-  />
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Amandi1221&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Amandi1221\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
+\</p>
 
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Amandi1221&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Most Used Languages"
-    height="180"
-  />
-
-  <br><br>
-
-  <img
-    src="https://streak-stats.demolab.com?user=Amandi1221&theme=tokyonight&hide_border=true"
-    alt="GitHub Contribution Streak"
-    width="70%"
-  />
-
-</div>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=Amandi1221&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Amandi1221\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
+\</p>
 
 ---
 
-## 🌐 Connect With Me
+## 🤝 Connect With Me
 
-<div align="center">
-
-<a href="https://www.linkedin.com/in/s-k-amandi-chamathsara-90490b331">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-</a>
-
-<a href="https://github.com/Amandi1221">
-  <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
-</a>
-
-<a href="https://amandi1221.github.io/Amandi1221/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-green?style=for-the-badge&logo=googlechrome" alt="Portfolio"/>
-</a>
-
-<a href="mailto:chamathsaraamandi2003@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" alt="Email"/>
-</a>
-
-</div>
+\<p>   \<a href="[https://www.linkedin.com/in/s-k-amandi-chamathsara-90490b331](https://www.linkedin.com/in/s-k-amandi-chamathsara-90490b331)">     \<img src="[https://img.shields.io/badge/LinkedIn-Amandi%20Chamathsara-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Amandi%20Chamathsara-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>   \</a>   \<a href="[https://github.com/Amandi1221](https://github.com/Amandi1221)">     \<img src="[https://img.shields.io/badge/GitHub-Amandi1221-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Amandi1221-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>   \</a>   \<a href="[https://amandi1221.github.io/Amandi1221/](https://amandi1221.github.io/Amandi1221/)">     \<img src="[https://img.shields.io/badge/Portfolio-Website-2E8B57?style=for-the-badge&logo=google-chrome](https://img.shields.io/badge/Portfolio-Website-2E8B57?style=for-the-badge\&logo=google-chrome)" alt="Portfolio"/>   \</a>   \<a href="mailto\:chamathsaraamandi2003\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a> \</p>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-### 💡 Keep Learning. Keep Building. Keep Improving.
+### 💡 "Learning, Building, and Growing Every Day."
 
 **Thank you for visiting my GitHub profile!**
 
-⭐ Always learning, building, and exploring new technologies.
-
-</div>
+\</div>
