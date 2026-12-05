@@ -1,28 +1,29 @@
-&#x20;\<div align="center">
+```html
+<div align="center">
 
 # Hi 👋, I'm Amandi Chamathsara
 
 ### Software Engineer Intern | HNDIT Undergraduate | Networking Enthusiast
 
-\<p>
-&#x20; \<a href="[https://github.com/Amandi1221](https://github.com/Amandi1221)">
-&#x20;   \<img src="[https://komarev.com/ghpvc/?username=Amandi1221&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Amandi1221\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views"/>
-&#x20; \</a>
-\</p>
+<p>
+  <a href="https://github.com/Amandi1221">
+    <img src="https://komarev.com/ghpvc/?username=Amandi1221&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+  </a>
+</p>
 
-\<p>
-&#x20; \<a href="[https://github.com/Amandi1221](https://github.com/Amandi1221)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/s-k-amandi-chamathsara-90490b331](https://www.linkedin.com/in/s-k-amandi-chamathsara-90490b331)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="[https://amandi1221.github.io/Amandi1221/](https://amandi1221.github.io/Amandi1221/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit-2E8B57?style=for-the-badge&logo=google-chrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-2E8B57?style=for-the-badge\&logo=google-chrome\&logoColor=white)" alt="Portfolio"/>
-&#x20; \</a>
-\</p>
+<p>
+  <a href="https://github.com/Amandi1221">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/s-k-amandi-chamathsara-90490b331">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="https://amandi1221.github.io/Amandi1221/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-2E8B57?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
+  </a>
+</p>
 
-\</div>
+</div>
 
 ---
 
@@ -30,15 +31,15 @@
 
 I am an enthusiastic IT undergraduate currently pursuing a Higher National Diploma in Information Technology (HNDIT) at the Sri Lanka Institute of Advanced Technological Education (SLIATE).
 
-Currently, I am working as a **Software Engineer Intern at Source Code Limited**, where I am developing my technical knowledge and gaining practical industry experience.
+Currently, I am working as a **Software Engineer Intern at Source Code Limited**, where I am gaining practical industry experience and improving my software development skills.
 
-I am passionate about software development, full-stack development, and computer networking. I enjoy learning new technologies, solving problems, and building practical applications.
+I am passionate about software engineering, full-stack development, and computer networking. I enjoy learning new technologies, solving problems, and developing practical applications.
 
-- 💼 Currently working as a Software Engineer Intern at Source Code Limited.
-- 🎓 Pursuing HNDIT at SLIATE.
+- 💼 Software Engineer Intern at Source Code Limited.
+- 🎓 HNDIT Undergraduate at SLIATE.
 - 💻 Interested in Software Engineering and Full Stack Development.
 - 🌐 Interested in Computer Networking and IT Infrastructure.
-- 🚀 Continuously learning and improving my technical skills.
+- 🚀 Continuously learning and exploring new technologies.
 - 🎯 Aspiring to become a skilled Software Engineer.
 
 ---
@@ -47,38 +48,39 @@ I am passionate about software development, full-stack development, and computer
 
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,php,js,cs,python](https://skillicons.dev/icons?i=java,php,js,cs,python)" alt="Programming Languages"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,php,js,cs,python" alt="Programming Languages"/>
+</p>
 
 ### Web Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,bootstrap](https://skillicons.dev/icons?i=html,css,bootstrap)" alt="Web Technologies"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap" alt="Web Technologies"/>
+</p>
 
 ### Frameworks & Backend Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nodejs,express](https://skillicons.dev/icons?i=react,nodejs,express)" alt="Frameworks and Backend"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express" alt="Frameworks and Backend Technologies"/>
+</p>
 
 ### Database
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" alt="Database"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql" alt="Database"/>
+</p>
 
 ### Development Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,visualstudio,netbeans,git,github,figma](https://skillicons.dev/icons?i=vscode,visualstudio,netbeans,git,github,figma)" alt="Development Tools"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github,figma" alt="Development Tools"/>
+</p>
 
 ### Additional Knowledge
 
 - Apache NetBeans
-- WAMP Server and XAMPP
+- WAMP Server
+- XAMPP
 - Computer Networking Fundamentals
 - Database Management
 - Responsive Web Development
@@ -93,7 +95,7 @@ I am passionate about software development, full-stack development, and computer
 
 - Developed an employee management application with CRUD operations.
 - Implemented employee search, filtering, and sorting.
-- Designed a dashboard with employee statistics.
+- Designed a dashboard displaying employee statistics.
 - Added form validation and duplicate email prevention.
 
 🔗 [View Project](https://github.com/Amandi1221/Employee-Management-System)
@@ -113,9 +115,10 @@ I am passionate about software development, full-stack development, and computer
 
 **Technologies:** Java, Java Swing, MySQL
 
-- Developed an airline management application.
+- Developed a desktop-based airline management application.
 - Implemented flight, employee, and passenger management.
 - Included ticket booking and cancellation functionality.
+- Managed application data using MySQL.
 
 🔗 [View Project](https://github.com/Amandi1221/Airline-Management-System)
 
@@ -169,30 +172,44 @@ Currently undertaking industrial training as part of my professional development
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Amandi1221&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Amandi1221\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats"/>
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Amandi1221&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Amandi1221&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Amandi1221\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amandi1221&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Amandi1221&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Amandi1221\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Amandi1221&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p>   \<a href="[https://www.linkedin.com/in/s-k-amandi-chamathsara-90490b331](https://www.linkedin.com/in/s-k-amandi-chamathsara-90490b331)">     \<img src="[https://img.shields.io/badge/LinkedIn-Amandi%20Chamathsara-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Amandi%20Chamathsara-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>   \</a>   \<a href="[https://github.com/Amandi1221](https://github.com/Amandi1221)">     \<img src="[https://img.shields.io/badge/GitHub-Amandi1221-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Amandi1221-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>   \</a>   \<a href="[https://amandi1221.github.io/Amandi1221/](https://amandi1221.github.io/Amandi1221/)">     \<img src="[https://img.shields.io/badge/Portfolio-Website-2E8B57?style=for-the-badge&logo=google-chrome](https://img.shields.io/badge/Portfolio-Website-2E8B57?style=for-the-badge\&logo=google-chrome)" alt="Portfolio"/>   \</a>   \<a href="mailto\:chamathsaraamandi2003\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a> \</p>
+<p>
+  <a href="https://www.linkedin.com/in/s-k-amandi-chamathsara-90490b331">
+    <img src="https://img.shields.io/badge/LinkedIn-Amandi%20Chamathsara-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/Amandi1221">
+    <img src="https://img.shields.io/badge/GitHub-Amandi1221-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://amandi1221.github.io/Amandi1221/">
+    <img src="https://img.shields.io/badge/Portfolio-Website-2E8B57?style=for-the-badge&logo=google-chrome" alt="Portfolio"/>
+  </a>
+  <a href="mailto:chamathsaraamandi2003@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-### 💡 "Learning, Building, and Growing Every Day."
+### 💡 Learning, Building, and Growing Every Day.
 
 **Thank you for visiting my GitHub profile!**
 
-\</div>
+</div>
+```
